@@ -1,0 +1,19 @@
+{
+  "name": "devcontext-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Firefox DevTools extension for capturing and compressing HTTP request/response pairs for AI debugging",
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "watch": "node esbuild.config.mjs --watch",
+    "dev": "web-ext run --source-dir dist --firefox-profile devcontext-dev --keep-profile-changes",
+    "start": "npm run watch & npm run dev"
+  },
+  "dependencies": {
+    "preact": "^10.25.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2",
+    "web-ext": "^8.4.0"
+  }
+}

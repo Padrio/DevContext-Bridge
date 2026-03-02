@@ -1,0 +1,90 @@
+{
+  "extensionName": {
+    "message": "DevContext Bridge"
+  },
+  "extensionDescription": {
+    "message": "HTTP-Anfragen und -Antworten erfassen und komprimieren für AI-Debugging"
+  },
+  "panelTitle": {
+    "message": "DevContext Bridge"
+  },
+  "emptyState": {
+    "message": "Noch keine Anfragen erfasst."
+  },
+  "emptyStateHint": {
+    "message": "Stellen Sie sicher, dass das Netzwerk-Panel mindestens einmal in dieser Sitzung geöffnet wurde."
+  },
+  "copyButton": {
+    "message": "Kopieren"
+  },
+  "clearButton": {
+    "message": "Leeren"
+  },
+  "copiedFeedback": {
+    "message": "Kopiert!"
+  },
+  "copyError": {
+    "message": "Kopieren fehlgeschlagen"
+  },
+  "filterAllMethods": {
+    "message": "Alle Methoden"
+  },
+  "filterAllStatus": {
+    "message": "Alle Status"
+  },
+  "filterUrlPlaceholder": {
+    "message": "Nach URL filtern..."
+  },
+  "formatText": {
+    "message": "Text"
+  },
+  "formatJson": {
+    "message": "JSON"
+  },
+  "optionMaskPii": {
+    "message": "Sensible Daten maskieren"
+  },
+  "optionBodies": {
+    "message": "Bodies einschließen"
+  },
+  "optionMaxBodyLength": {
+    "message": "Max. Body-Länge"
+  },
+  "charCount": {
+    "message": "$COUNT$ Zeichen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "selectedCount": {
+    "message": "$COUNT$ Anfragen ausgewählt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "selectAll": {
+    "message": "Alle auswählen"
+  },
+  "colMethod": {
+    "message": "Methode"
+  },
+  "colStatus": {
+    "message": "Status"
+  },
+  "colPath": {
+    "message": "Pfad"
+  },
+  "colType": {
+    "message": "Typ"
+  },
+  "colSize": {
+    "message": "Größe"
+  },
+  "outputPlaceholder": {
+    "message": "Anfragen auswählen, um komprimierte Ausgabe zu sehen."
+  }
+}

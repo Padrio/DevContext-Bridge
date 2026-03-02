@@ -1,0 +1,118 @@
+{
+  "extensionName": {
+    "message": "DevContext Bridge",
+    "description": "Name of the extension"
+  },
+  "extensionDescription": {
+    "message": "Capture and compress HTTP request/response pairs for AI debugging",
+    "description": "Description of the extension"
+  },
+  "panelTitle": {
+    "message": "DevContext Bridge",
+    "description": "Title of the DevTools panel tab"
+  },
+  "emptyState": {
+    "message": "No requests captured yet.",
+    "description": "Shown when no requests have been captured"
+  },
+  "emptyStateHint": {
+    "message": "Make sure the Network panel has been opened at least once in this session.",
+    "description": "Hint about Network panel requirement"
+  },
+  "copyButton": {
+    "message": "Copy",
+    "description": "Copy to clipboard button label"
+  },
+  "clearButton": {
+    "message": "Clear",
+    "description": "Clear all requests button label"
+  },
+  "copiedFeedback": {
+    "message": "Copied!",
+    "description": "Feedback shown after successful copy"
+  },
+  "copyError": {
+    "message": "Copy failed",
+    "description": "Feedback shown when copy fails"
+  },
+  "filterAllMethods": {
+    "message": "All Methods",
+    "description": "Filter dropdown option for all HTTP methods"
+  },
+  "filterAllStatus": {
+    "message": "All Status",
+    "description": "Filter dropdown option for all status codes"
+  },
+  "filterUrlPlaceholder": {
+    "message": "Filter by URL...",
+    "description": "Placeholder text for URL filter input"
+  },
+  "formatText": {
+    "message": "Text",
+    "description": "Text output format option"
+  },
+  "formatJson": {
+    "message": "JSON",
+    "description": "JSON output format option"
+  },
+  "optionMaskPii": {
+    "message": "Mask sensitive data",
+    "description": "Checkbox label for PII masking toggle"
+  },
+  "optionBodies": {
+    "message": "Include bodies",
+    "description": "Checkbox label for including request/response bodies"
+  },
+  "optionMaxBodyLength": {
+    "message": "Max body length",
+    "description": "Label for max body length input"
+  },
+  "charCount": {
+    "message": "$COUNT$ characters",
+    "description": "Character count display",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1234"
+      }
+    }
+  },
+  "selectedCount": {
+    "message": "$COUNT$ requests selected",
+    "description": "Selected request count display",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "selectAll": {
+    "message": "Select all",
+    "description": "Select all checkbox label"
+  },
+  "colMethod": {
+    "message": "Method",
+    "description": "Table column header for HTTP method"
+  },
+  "colStatus": {
+    "message": "Status",
+    "description": "Table column header for status code"
+  },
+  "colPath": {
+    "message": "Path",
+    "description": "Table column header for URL path"
+  },
+  "colType": {
+    "message": "Type",
+    "description": "Table column header for content type"
+  },
+  "colSize": {
+    "message": "Size",
+    "description": "Table column header for response size"
+  },
+  "outputPlaceholder": {
+    "message": "Select requests to see compressed output.",
+    "description": "Placeholder when no requests are selected"
+  }
+}
